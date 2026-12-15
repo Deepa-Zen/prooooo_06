@@ -4,6 +4,8 @@
 
 ## 1. Project Overview
 
+project link:https://colab.research.google.com/drive/1BISnn0Uwh_VocLBCNuVRhbR1QDZP_0c1#scrollTo=wR59NEKwmSmP
+
 Smart Semantic Search is a Python-based application that allows users to search for information using natural language queries.
 
 The system understands the meaning of user questions and retrieves relevant information using vector embeddings and semantic similarity search.
